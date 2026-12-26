@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Chelase — Build where work happens.</title>
+  <desc id="desc">FDE and intelligent organizations. From real workflows to working systems.</desc>
+  <rect width="1200" height="360" fill="#111715"/>
+  <path d="M0 0h1200v360H0z" fill="none" stroke="#39453f" stroke-width="2"/>
+  <path d="M835 0v360M990 0v360M0 307h1200" stroke="#354039" stroke-width="1"/>
+  <path d="M840 306 991 155l152 152M993 306l151-151" fill="none" stroke="#b3d6a2" stroke-width="2" opacity=".6"/>
+  <circle cx="990" cy="155" r="9" fill="#b3d6a2"/>
+  <path d="M835 155h355M990 0v360" stroke="#354039" stroke-width="1" stroke-dasharray="4 7"/>
+  <text x="54" y="55" fill="#b3d6a2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">CHELASE  /  FIELD NOTES</text>
+  <text x="54" y="148" fill="#f2f0e7" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Build where</text>
+  <text x="54" y="214" fill="#f2f0e7" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">work happens<tspan fill="#b3d6a2">.</tspan></text>
+  <text x="56" y="266" fill="#afbbb2" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3">FDE  /  INTELLIGENT ORGANIZATIONS</text>
+  <text x="54" y="337" fill="#84958a" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">FROM REAL WORKFLOWS TO WORKING SYSTEMS</text>
+  <text x="1135" y="337" fill="#84958a" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">001</text>
+</svg>
