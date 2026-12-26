@@ -44,14 +44,6 @@
 
 <br />
 
-## 开源项目 / Open Source
-
-**[VoxAgent](https://github.com/Chelase/VoxAgent)**
-
-独立的手机端实时语音与多模态 Agent（Flutter · Android / iOS）：支持连续对话与自然打断、图像与实时摄像头视频理解、可扩展本地工具以及后台自主任务队列；对打开外部应用、取消任务等敏感操作强制保留人工确认门禁，凭证仅保存在本机系统安全存储。
-
-<br />
-
 ---
 
 <p align="center">
