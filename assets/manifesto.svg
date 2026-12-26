@@ -1,16 +1,78 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Chelase — Build where work happens.</title>
-  <desc id="desc">FDE and intelligent organizations. From real workflows to working systems.</desc>
+  <title id="title">Chelase — 在工作发生的地方，构建智能组织 / Build where work happens</title>
+  <desc id="desc">前线部署工程师（FDE）与分层智能组织体系：从真实流程出发，双向赋能，交付持续运转的系统。Forward Deployed Engineer &amp; Intelligent Organization Systems.</desc>
+
+  <!-- Canvas & architectural grid -->
   <rect width="1200" height="360" fill="#111715"/>
-  <path d="M0 0h1200v360H0z" fill="none" stroke="#39453f" stroke-width="2"/>
-  <path d="M835 0v360M990 0v360M0 307h1200" stroke="#354039" stroke-width="1"/>
-  <path d="M840 306 991 155l152 152M993 306l151-151" fill="none" stroke="#b3d6a2" stroke-width="2" opacity=".6"/>
-  <circle cx="990" cy="155" r="9" fill="#b3d6a2"/>
-  <path d="M835 155h355M990 0v360" stroke="#354039" stroke-width="1" stroke-dasharray="4 7"/>
-  <text x="54" y="55" fill="#b3d6a2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">CHELASE  /  FIELD NOTES</text>
-  <text x="54" y="148" fill="#f2f0e7" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Build where</text>
-  <text x="54" y="214" fill="#f2f0e7" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">work happens<tspan fill="#b3d6a2">.</tspan></text>
-  <text x="56" y="266" fill="#afbbb2" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3">FDE  /  INTELLIGENT ORGANIZATIONS</text>
-  <text x="54" y="337" fill="#84958a" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">FROM REAL WORKFLOWS TO WORKING SYSTEMS</text>
-  <text x="1135" y="337" fill="#84958a" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">001</text>
+  <rect x="1" y="1" width="1198" height="358" fill="none" stroke="#39453f" stroke-width="2"/>
+  <path d="M816 0v360M0 306h1200" stroke="#354039" stroke-width="1"/>
+  <path d="M816 48h384" stroke="#29332e" stroke-width="1" stroke-dasharray="4 6"/>
+
+  <!-- Left editorial manifesto (Chinese primary, English secondary) -->
+  <text x="54" y="56" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.2">
+    <tspan fill="#b3d6a2">CHELASE · 前线部署工程师</tspan>
+    <tspan fill="#4e5f56" dx="5">/</tspan>
+    <tspan fill="#84958a" dx="5" font-size="12" font-weight="600" letter-spacing="2">FORWARD DEPLOYED ENGINEER</tspan>
+  </text>
+
+  <text x="54" y="138" fill="#f2f0e7" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="2">在工作发生的地方</text>
+  <text x="54" y="204" fill="#f2f0e7" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="2">构建智能组织<tspan fill="#b3d6a2">。</tspan></text>
+
+  <text x="56" y="256" fill="#afbbb2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, Helvetica, sans-serif" font-size="17" font-weight="500" letter-spacing="0.8">Build where work happens  ·  FDE &amp; Intelligent Organizations</text>
+
+  <!-- Right architectural schematic: 4-tier layered org + two-way FDE loop -->
+  <text x="846" y="32" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">
+    <tspan fill="#b3d6a2">分层智能组织</tspan>
+    <tspan fill="#4e5f56" dx="4">/</tspan>
+    <tspan fill="#84958a" dx="4" font-size="11" font-weight="500" letter-spacing="1.6">LAYERED ORG</tspan>
+  </text>
+
+  <!-- Left delegation rail (authorized top-down coordination) -->
+  <path d="M856 83v150M856 83h24M856 133h24M856 183h24M856 233h24" fill="none" stroke="#46554d" stroke-width="1.5"/>
+  <circle cx="856" cy="83" r="3.5" fill="#6f8377"/>
+  <circle cx="856" cy="133" r="3.5" fill="#6f8377"/>
+  <circle cx="856" cy="183" r="3.5" fill="#6f8377"/>
+  <circle cx="856" cy="233" r="5" fill="#b3d6a2"/>
+
+  <!-- Right upward distillation rail (field-to-org knowledge & skill promotion) -->
+  <path d="M1136 183h24M1136 133h24" fill="none" stroke="#b3d6a2" stroke-width="1.2" opacity="0.35"/>
+  <path d="M1136 233h24V83h-20" fill="none" stroke="#b3d6a2" stroke-width="1.8" opacity="0.8"/>
+  <path d="M1145 78l-6 5 6 5" fill="none" stroke="#b3d6a2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+
+  <!-- Tier 1: Enterprise -->
+  <rect x="880" y="64" width="256" height="38" rx="4" fill="#161e1a" stroke="#354039" stroke-width="1.2"/>
+  <text x="896" y="88" fill="#e6eae4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="14" font-weight="600" letter-spacing="1">企业层</text>
+  <text x="1120" y="87" fill="#84958a" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">ENTERPRISE</text>
+
+  <!-- Tier 2: Department -->
+  <rect x="880" y="114" width="256" height="38" rx="4" fill="#161e1a" stroke="#354039" stroke-width="1.2"/>
+  <text x="896" y="138" fill="#e6eae4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="14" font-weight="600" letter-spacing="1">部门层</text>
+  <text x="1120" y="137" fill="#84958a" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">DEPARTMENT</text>
+
+  <!-- Tier 3: Business -->
+  <rect x="880" y="164" width="256" height="38" rx="4" fill="#161e1a" stroke="#354039" stroke-width="1.2"/>
+  <text x="896" y="188" fill="#e6eae4" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="14" font-weight="600" letter-spacing="1">业务层</text>
+  <text x="1120" y="187" fill="#84958a" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">BUSINESS</text>
+
+  <!-- Tier 4: Field & People (Active anchor) -->
+  <rect x="880" y="214" width="256" height="38" rx="4" fill="#19251e" stroke="#b3d6a2" stroke-opacity="0.7" stroke-width="1.4"/>
+  <text x="896" y="238" fill="#f2f0e7" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700" letter-spacing="1">员工现场</text>
+  <text x="1120" y="237" fill="#b3d6a2" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">FIELD · AGENT</text>
+
+  <!-- Right schematic caption -->
+  <text x="1008" y="283" fill="#84958a" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" letter-spacing="1.2">独立身份 · 权限边界 · 能力沉淀</text>
+
+  <!-- Footer bar (Chinese primary, English secondary) -->
+  <text x="54" y="338" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1">
+    <tspan fill="#c5d0c8">从真实流程出发，交付持续运转的系统</tspan>
+    <tspan fill="#4e5f56" dx="5">/</tspan>
+    <tspan fill="#84958a" dx="5" font-size="11.5" font-weight="500" letter-spacing="1.4">FROM REAL WORKFLOWS TO WORKING SYSTEMS</tspan>
+  </text>
+
+  <text x="846" y="338" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1">
+    <tspan fill="#b3d6a2">双向赋能</tspan>
+    <tspan fill="#4e5f56" dx="4">/</tspan>
+    <tspan fill="#84958a" dx="4" font-size="11" font-weight="500" letter-spacing="1.4">TWO-WAY FDE</tspan>
+  </text>
+  <text x="1170" y="338" fill="#84958a" text-anchor="end" font-family="'Segoe UI', Consolas, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2">001</text>
 </svg>
